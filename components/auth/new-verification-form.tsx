@@ -37,7 +37,7 @@ export const NewVerificationForm = () => {
 
   useEffect(() => {
     onSubmit()
-  }, [token])
+  }, [token, onSubmit])
 
   return (
     <CardWrapper
